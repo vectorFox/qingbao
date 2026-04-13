@@ -1,0 +1,687 @@
+﻿[
+    {
+        "period_id":  0,
+        "label":  "November 2000 - July 2007",
+        "index_url":  "http://www.faqs.org/cia/index_0.html"
+    },
+    {
+        "period_id":  1,
+        "label":  "August 1999 - November 2000",
+        "index_url":  "http://www.faqs.org/cia/index_1.html"
+    },
+    {
+        "period_id":  2,
+        "label":  "February 1998 - August 1999",
+        "index_url":  "http://www.faqs.org/cia/index_2.html"
+    },
+    {
+        "period_id":  3,
+        "label":  "July 1996 - February 1998",
+        "index_url":  "http://www.faqs.org/cia/index_3.html"
+    },
+    {
+        "period_id":  4,
+        "label":  "July 1995 - July 1996",
+        "index_url":  "http://www.faqs.org/cia/index_4.html"
+    },
+    {
+        "period_id":  5,
+        "label":  "January 1995 - July 1995",
+        "index_url":  "http://www.faqs.org/cia/index_5.html"
+    },
+    {
+        "period_id":  6,
+        "label":  "April 1994 - January 1995",
+        "index_url":  "http://www.faqs.org/cia/index_6.html"
+    },
+    {
+        "period_id":  7,
+        "label":  "July 1993 - April 1994",
+        "index_url":  "http://www.faqs.org/cia/index_7.html"
+    },
+    {
+        "period_id":  8,
+        "label":  "October 1992 - July 1993",
+        "index_url":  "http://www.faqs.org/cia/index_8.html"
+    },
+    {
+        "period_id":  9,
+        "label":  "February 1992 - September 1992",
+        "index_url":  "http://www.faqs.org/cia/index_9.html"
+    },
+    {
+        "period_id":  10,
+        "label":  "August 1991 - February 1992",
+        "index_url":  "http://www.faqs.org/cia/index_10.html"
+    },
+    {
+        "period_id":  11,
+        "label":  "March 1991 - August 1991",
+        "index_url":  "http://www.faqs.org/cia/index_11.html"
+    },
+    {
+        "period_id":  12,
+        "label":  "January 1991 - March 1991",
+        "index_url":  "http://www.faqs.org/cia/index_12.html"
+    },
+    {
+        "period_id":  13,
+        "label":  "September 1990 - January 1991",
+        "index_url":  "http://www.faqs.org/cia/index_13.html"
+    },
+    {
+        "period_id":  14,
+        "label":  "April 1990 - September 1990",
+        "index_url":  "http://www.faqs.org/cia/index_14.html"
+    },
+    {
+        "period_id":  15,
+        "label":  "November 1989 - April 1990",
+        "index_url":  "http://www.faqs.org/cia/index_15.html"
+    },
+    {
+        "period_id":  16,
+        "label":  "May 1989 - November 1989",
+        "index_url":  "http://www.faqs.org/cia/index_16.html"
+    },
+    {
+        "period_id":  17,
+        "label":  "November 1988 - May 1989",
+        "index_url":  "http://www.faqs.org/cia/index_17.html"
+    },
+    {
+        "period_id":  18,
+        "label":  "May 1988 - November 1988",
+        "index_url":  "http://www.faqs.org/cia/index_18.html"
+    },
+    {
+        "period_id":  19,
+        "label":  "November 1987 - May 1988",
+        "index_url":  "http://www.faqs.org/cia/index_19.html"
+    },
+    {
+        "period_id":  20,
+        "label":  "June 1987 - November 1987",
+        "index_url":  "http://www.faqs.org/cia/index_20.html"
+    },
+    {
+        "period_id":  21,
+        "label":  "October 1986 - June 1987",
+        "index_url":  "http://www.faqs.org/cia/index_21.html"
+    },
+    {
+        "period_id":  22,
+        "label":  "April 1986 - October 1986",
+        "index_url":  "http://www.faqs.org/cia/index_22.html"
+    },
+    {
+        "period_id":  23,
+        "label":  "November 1985 - April 1986",
+        "index_url":  "http://www.faqs.org/cia/index_23.html"
+    },
+    {
+        "period_id":  24,
+        "label":  "April 1985 - November 1985",
+        "index_url":  "http://www.faqs.org/cia/index_24.html"
+    },
+    {
+        "period_id":  25,
+        "label":  "November 1984 - April 1985",
+        "index_url":  "http://www.faqs.org/cia/index_25.html"
+    },
+    {
+        "period_id":  26,
+        "label":  "May 1984 - November 1984",
+        "index_url":  "http://www.faqs.org/cia/index_26.html"
+    },
+    {
+        "period_id":  27,
+        "label":  "January 1984 - May 1984",
+        "index_url":  "http://www.faqs.org/cia/index_27.html"
+    },
+    {
+        "period_id":  28,
+        "label":  "September 1983 - January 1984",
+        "index_url":  "http://www.faqs.org/cia/index_28.html"
+    },
+    {
+        "period_id":  29,
+        "label":  "April 1983 - September 1983",
+        "index_url":  "http://www.faqs.org/cia/index_29.html"
+    },
+    {
+        "period_id":  30,
+        "label":  "November 1982 - April 1983",
+        "index_url":  "http://www.faqs.org/cia/index_30.html"
+    },
+    {
+        "period_id":  31,
+        "label":  "July 1982 - November 1982",
+        "index_url":  "http://www.faqs.org/cia/index_31.html"
+    },
+    {
+        "period_id":  32,
+        "label":  "March 1982 - June 1982",
+        "index_url":  "http://www.faqs.org/cia/index_32.html"
+    },
+    {
+        "period_id":  33,
+        "label":  "December 1981 - March 1982",
+        "index_url":  "http://www.faqs.org/cia/index_33.html"
+    },
+    {
+        "period_id":  34,
+        "label":  "September 1981 - December 1981",
+        "index_url":  "http://www.faqs.org/cia/index_34.html"
+    },
+    {
+        "period_id":  35,
+        "label":  "July 1981 - September 1981",
+        "index_url":  "http://www.faqs.org/cia/index_35.html"
+    },
+    {
+        "period_id":  36,
+        "label":  "April 1981 - July 1981",
+        "index_url":  "http://www.faqs.org/cia/index_36.html"
+    },
+    {
+        "period_id":  37,
+        "label":  "January 1981 - April 1981",
+        "index_url":  "http://www.faqs.org/cia/index_37.html"
+    },
+    {
+        "period_id":  38,
+        "label":  "November 1980 - January 1981",
+        "index_url":  "http://www.faqs.org/cia/index_38.html"
+    },
+    {
+        "period_id":  39,
+        "label":  "September 1980 - November 1980",
+        "index_url":  "http://www.faqs.org/cia/index_39.html"
+    },
+    {
+        "period_id":  40,
+        "label":  "May 1980 - September 1980",
+        "index_url":  "http://www.faqs.org/cia/index_40.html"
+    },
+    {
+        "period_id":  41,
+        "label":  "February 1980 - May 1980",
+        "index_url":  "http://www.faqs.org/cia/index_41.html"
+    },
+    {
+        "period_id":  42,
+        "label":  "August 1979 - February 1980",
+        "index_url":  "http://www.faqs.org/cia/index_42.html"
+    },
+    {
+        "period_id":  43,
+        "label":  "August 1978 - July 1979",
+        "index_url":  "http://www.faqs.org/cia/index_43.html"
+    },
+    {
+        "period_id":  44,
+        "label":  "January 1978 - August 1978",
+        "index_url":  "http://www.faqs.org/cia/index_44.html"
+    },
+    {
+        "period_id":  45,
+        "label":  "June 1977 - January 1978",
+        "index_url":  "http://www.faqs.org/cia/index_45.html"
+    },
+    {
+        "period_id":  46,
+        "label":  "November 1976 - June 1977",
+        "index_url":  "http://www.faqs.org/cia/index_46.html"
+    },
+    {
+        "period_id":  47,
+        "label":  "June 1976 - November 1976",
+        "index_url":  "http://www.faqs.org/cia/index_47.html"
+    },
+    {
+        "period_id":  48,
+        "label":  "January 1976 - June 1976",
+        "index_url":  "http://www.faqs.org/cia/index_48.html"
+    },
+    {
+        "period_id":  49,
+        "label":  "August 1975 - December 1975",
+        "index_url":  "http://www.faqs.org/cia/index_49.html"
+    },
+    {
+        "period_id":  50,
+        "label":  "February 1975 - August 1975",
+        "index_url":  "http://www.faqs.org/cia/index_50.html"
+    },
+    {
+        "period_id":  51,
+        "label":  "September 1974 - February 1975",
+        "index_url":  "http://www.faqs.org/cia/index_51.html"
+    },
+    {
+        "period_id":  52,
+        "label":  "May 1974 - September 1974",
+        "index_url":  "http://www.faqs.org/cia/index_52.html"
+    },
+    {
+        "period_id":  53,
+        "label":  "December 1973 - May 1974",
+        "index_url":  "http://www.faqs.org/cia/index_53.html"
+    },
+    {
+        "period_id":  54,
+        "label":  "August 1973 - December 1973",
+        "index_url":  "http://www.faqs.org/cia/index_54.html"
+    },
+    {
+        "period_id":  55,
+        "label":  "February 1973 - August 1973",
+        "index_url":  "http://www.faqs.org/cia/index_55.html"
+    },
+    {
+        "period_id":  56,
+        "label":  "July 1972 - February 1973",
+        "index_url":  "http://www.faqs.org/cia/index_56.html"
+    },
+    {
+        "period_id":  57,
+        "label":  "December 1971 - July 1972",
+        "index_url":  "http://www.faqs.org/cia/index_57.html"
+    },
+    {
+        "period_id":  58,
+        "label":  "February 1971 - December 1971",
+        "index_url":  "http://www.faqs.org/cia/index_58.html"
+    },
+    {
+        "period_id":  59,
+        "label":  "September 1970 - February 1971",
+        "index_url":  "http://www.faqs.org/cia/index_59.html"
+    },
+    {
+        "period_id":  60,
+        "label":  "March 1970 - September 1970",
+        "index_url":  "http://www.faqs.org/cia/index_60.html"
+    },
+    {
+        "period_id":  61,
+        "label":  "August 1969 - March 1970",
+        "index_url":  "http://www.faqs.org/cia/index_61.html"
+    },
+    {
+        "period_id":  62,
+        "label":  "February 1969 - August 1969",
+        "index_url":  "http://www.faqs.org/cia/index_62.html"
+    },
+    {
+        "period_id":  63,
+        "label":  "October 1968 - February 1969",
+        "index_url":  "http://www.faqs.org/cia/index_63.html"
+    },
+    {
+        "period_id":  64,
+        "label":  "August 1968 - October 1968",
+        "index_url":  "http://www.faqs.org/cia/index_64.html"
+    },
+    {
+        "period_id":  65,
+        "label":  "May 1968 - August 1968",
+        "index_url":  "http://www.faqs.org/cia/index_65.html"
+    },
+    {
+        "period_id":  66,
+        "label":  "February 1968 - May 1968",
+        "index_url":  "http://www.faqs.org/cia/index_66.html"
+    },
+    {
+        "period_id":  67,
+        "label":  "January 1968 - February 1968",
+        "index_url":  "http://www.faqs.org/cia/index_67.html"
+    },
+    {
+        "period_id":  68,
+        "label":  "October 1967 - January 1968",
+        "index_url":  "http://www.faqs.org/cia/index_68.html"
+    },
+    {
+        "period_id":  69,
+        "label":  "August 1967 - October 1967",
+        "index_url":  "http://www.faqs.org/cia/index_69.html"
+    },
+    {
+        "period_id":  70,
+        "label":  "June 1967 - August 1967",
+        "index_url":  "http://www.faqs.org/cia/index_70.html"
+    },
+    {
+        "period_id":  71,
+        "label":  "March 1967 - June 1967",
+        "index_url":  "http://www.faqs.org/cia/index_71.html"
+    },
+    {
+        "period_id":  72,
+        "label":  "October 1966 - March 1967",
+        "index_url":  "http://www.faqs.org/cia/index_72.html"
+    },
+    {
+        "period_id":  73,
+        "label":  "May 1966 - October 1966",
+        "index_url":  "http://www.faqs.org/cia/index_73.html"
+    },
+    {
+        "period_id":  74,
+        "label":  "February 1966 - May 1966",
+        "index_url":  "http://www.faqs.org/cia/index_74.html"
+    },
+    {
+        "period_id":  75,
+        "label":  "September 1965 - February 1966",
+        "index_url":  "http://www.faqs.org/cia/index_75.html"
+    },
+    {
+        "period_id":  76,
+        "label":  "May 1965 - September 1965",
+        "index_url":  "http://www.faqs.org/cia/index_76.html"
+    },
+    {
+        "period_id":  77,
+        "label":  "February 1965 - May 1965",
+        "index_url":  "http://www.faqs.org/cia/index_77.html"
+    },
+    {
+        "period_id":  78,
+        "label":  "October 1964 - February 1965",
+        "index_url":  "http://www.faqs.org/cia/index_78.html"
+    },
+    {
+        "period_id":  79,
+        "label":  "June 1964 - October 1964",
+        "index_url":  "http://www.faqs.org/cia/index_79.html"
+    },
+    {
+        "period_id":  80,
+        "label":  "February 1964 - June 1964",
+        "index_url":  "http://www.faqs.org/cia/index_80.html"
+    },
+    {
+        "period_id":  81,
+        "label":  "November 1963 - February 1964",
+        "index_url":  "http://www.faqs.org/cia/index_81.html"
+    },
+    {
+        "period_id":  82,
+        "label":  "July 1963 - November 1963",
+        "index_url":  "http://www.faqs.org/cia/index_82.html"
+    },
+    {
+        "period_id":  83,
+        "label":  "April 1963 - July 1963",
+        "index_url":  "http://www.faqs.org/cia/index_83.html"
+    },
+    {
+        "period_id":  84,
+        "label":  "February 1963 - April 1963",
+        "index_url":  "http://www.faqs.org/cia/index_84.html"
+    },
+    {
+        "period_id":  85,
+        "label":  "December 1962 - February 1963",
+        "index_url":  "http://www.faqs.org/cia/index_85.html"
+    },
+    {
+        "period_id":  86,
+        "label":  "October 1962 - December 1962",
+        "index_url":  "http://www.faqs.org/cia/index_86.html"
+    },
+    {
+        "period_id":  87,
+        "label":  "July 1962 - October 1962",
+        "index_url":  "http://www.faqs.org/cia/index_87.html"
+    },
+    {
+        "period_id":  88,
+        "label":  "May 1962 - July 1962",
+        "index_url":  "http://www.faqs.org/cia/index_88.html"
+    },
+    {
+        "period_id":  89,
+        "label":  "March 1962 - May 1962",
+        "index_url":  "http://www.faqs.org/cia/index_89.html"
+    },
+    {
+        "period_id":  90,
+        "label":  "December 1961 - March 1962",
+        "index_url":  "http://www.faqs.org/cia/index_90.html"
+    },
+    {
+        "period_id":  91,
+        "label":  "September 1961 - December 1961",
+        "index_url":  "http://www.faqs.org/cia/index_91.html"
+    },
+    {
+        "period_id":  92,
+        "label":  "May 1961 - September 1961",
+        "index_url":  "http://www.faqs.org/cia/index_92.html"
+    },
+    {
+        "period_id":  93,
+        "label":  "February 1961 - May 1961",
+        "index_url":  "http://www.faqs.org/cia/index_93.html"
+    },
+    {
+        "period_id":  94,
+        "label":  "October 1960 - February 1961",
+        "index_url":  "http://www.faqs.org/cia/index_94.html"
+    },
+    {
+        "period_id":  95,
+        "label":  "July 1960 - October 1960",
+        "index_url":  "http://www.faqs.org/cia/index_95.html"
+    },
+    {
+        "period_id":  96,
+        "label":  "April 1960 - July 1960",
+        "index_url":  "http://www.faqs.org/cia/index_96.html"
+    },
+    {
+        "period_id":  97,
+        "label":  "September 1959 - April 1960",
+        "index_url":  "http://www.faqs.org/cia/index_97.html"
+    },
+    {
+        "period_id":  98,
+        "label":  "March 1959 - September 1959",
+        "index_url":  "http://www.faqs.org/cia/index_98.html"
+    },
+    {
+        "period_id":  99,
+        "label":  "July 1958 - March 1959",
+        "index_url":  "http://www.faqs.org/cia/index_99.html"
+    },
+    {
+        "period_id":  100,
+        "label":  "September 1957 - July 1958",
+        "index_url":  "http://www.faqs.org/cia/index_100.html"
+    },
+    {
+        "period_id":  101,
+        "label":  "November 1956 - September 1957",
+        "index_url":  "http://www.faqs.org/cia/index_101.html"
+    },
+    {
+        "period_id":  102,
+        "label":  "May 1956 - November 1956",
+        "index_url":  "http://www.faqs.org/cia/index_102.html"
+    },
+    {
+        "period_id":  103,
+        "label":  "June 1955 - May 1956",
+        "index_url":  "http://www.faqs.org/cia/index_103.html"
+    },
+    {
+        "period_id":  104,
+        "label":  "October 1954 - June 1955",
+        "index_url":  "http://www.faqs.org/cia/index_104.html"
+    },
+    {
+        "period_id":  105,
+        "label":  "July 1954 - October 1954",
+        "index_url":  "http://www.faqs.org/cia/index_105.html"
+    },
+    {
+        "period_id":  106,
+        "label":  "June 1954 - July 1954",
+        "index_url":  "http://www.faqs.org/cia/index_106.html"
+    },
+    {
+        "period_id":  107,
+        "label":  "June 1954 - June 1954",
+        "index_url":  "http://www.faqs.org/cia/index_107.html"
+    },
+    {
+        "period_id":  108,
+        "label":  "June 1954 - June 1954",
+        "index_url":  "http://www.faqs.org/cia/index_108.html"
+    },
+    {
+        "period_id":  109,
+        "label":  "June 1954 - June 1954",
+        "index_url":  "http://www.faqs.org/cia/index_109.html"
+    },
+    {
+        "period_id":  110,
+        "label":  "June 1954 - June 1954",
+        "index_url":  "http://www.faqs.org/cia/index_110.html"
+    },
+    {
+        "period_id":  111,
+        "label":  "May 1954 - June 1954",
+        "index_url":  "http://www.faqs.org/cia/index_111.html"
+    },
+    {
+        "period_id":  112,
+        "label":  "May 1954 - May 1954",
+        "index_url":  "http://www.faqs.org/cia/index_112.html"
+    },
+    {
+        "period_id":  113,
+        "label":  "May 1954 - May 1954",
+        "index_url":  "http://www.faqs.org/cia/index_113.html"
+    },
+    {
+        "period_id":  114,
+        "label":  "May 1954 - May 1954",
+        "index_url":  "http://www.faqs.org/cia/index_114.html"
+    },
+    {
+        "period_id":  115,
+        "label":  "April 1954 - May 1954",
+        "index_url":  "http://www.faqs.org/cia/index_115.html"
+    },
+    {
+        "period_id":  116,
+        "label":  "April 1954 - April 1954",
+        "index_url":  "http://www.faqs.org/cia/index_116.html"
+    },
+    {
+        "period_id":  117,
+        "label":  "April 1954 - April 1954",
+        "index_url":  "http://www.faqs.org/cia/index_117.html"
+    },
+    {
+        "period_id":  118,
+        "label":  "March 1954 - March 1954",
+        "index_url":  "http://www.faqs.org/cia/index_118.html"
+    },
+    {
+        "period_id":  119,
+        "label":  "March 1954 - March 1954",
+        "index_url":  "http://www.faqs.org/cia/index_119.html"
+    },
+    {
+        "period_id":  120,
+        "label":  "February 1954 - March 1954",
+        "index_url":  "http://www.faqs.org/cia/index_120.html"
+    },
+    {
+        "period_id":  121,
+        "label":  "January 1954 - February 1954",
+        "index_url":  "http://www.faqs.org/cia/index_121.html"
+    },
+    {
+        "period_id":  122,
+        "label":  "January 1954 - January 1954",
+        "index_url":  "http://www.faqs.org/cia/index_122.html"
+    },
+    {
+        "period_id":  123,
+        "label":  "November 1953 - January 1954",
+        "index_url":  "http://www.faqs.org/cia/index_123.html"
+    },
+    {
+        "period_id":  124,
+        "label":  "August 1953 - November 1953",
+        "index_url":  "http://www.faqs.org/cia/index_124.html"
+    },
+    {
+        "period_id":  125,
+        "label":  "April 1953 - August 1953",
+        "index_url":  "http://www.faqs.org/cia/index_125.html"
+    },
+    {
+        "period_id":  126,
+        "label":  "October 1952 - March 1953",
+        "index_url":  "http://www.faqs.org/cia/index_126.html"
+    },
+    {
+        "period_id":  127,
+        "label":  "November 1951 - October 1952",
+        "index_url":  "http://www.faqs.org/cia/index_127.html"
+    },
+    {
+        "period_id":  128,
+        "label":  "September 1950 - November 1951",
+        "index_url":  "http://www.faqs.org/cia/index_128.html"
+    },
+    {
+        "period_id":  129,
+        "label":  "December 1949 - September 1950",
+        "index_url":  "http://www.faqs.org/cia/index_129.html"
+    },
+    {
+        "period_id":  130,
+        "label":  "January 1949 - December 1949",
+        "index_url":  "http://www.faqs.org/cia/index_130.html"
+    },
+    {
+        "period_id":  131,
+        "label":  "February 1948 - January 1949",
+        "index_url":  "http://www.faqs.org/cia/index_131.html"
+    },
+    {
+        "period_id":  132,
+        "label":  "August 1945 - February 1948",
+        "index_url":  "http://www.faqs.org/cia/index_132.html"
+    },
+    {
+        "period_id":  133,
+        "label":  "March 1945 - August 1945",
+        "index_url":  "http://www.faqs.org/cia/index_133.html"
+    },
+    {
+        "period_id":  134,
+        "label":  "January 1945 - March 1945",
+        "index_url":  "http://www.faqs.org/cia/index_134.html"
+    },
+    {
+        "period_id":  135,
+        "label":  "June 1944 - January 1945",
+        "index_url":  "http://www.faqs.org/cia/index_135.html"
+    },
+    {
+        "period_id":  136,
+        "label":  "January 1942 - June 1944",
+        "index_url":  "http://www.faqs.org/cia/index_136.html"
+    }
+]

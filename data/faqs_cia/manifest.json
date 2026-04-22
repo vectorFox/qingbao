@@ -1,17 +1,15 @@
-﻿{
-    "source":  "http://www.faqs.org/cia/index.html",
-    "scraped_at":  "2026-04-14T03:50:12",
-    "period_count":  137,
-    "document_count":  13647,
-    "documents_fetched":  0,
-    "documents_skipped":  40,
-    "documents_failed":  0,
-    "documents_saved_total":  58,
-    "output_files":  [
-                         "periods.json",
-                         "documents_metadata.jsonl",
-                         "documents_metadata.csv",
-                         "failed_documents.jsonl",
-                         "documents/*.json"
-                     ]
+{
+  "source": "http://www.faqs.org/cia/index.html",
+  "scraped_at": "2026-04-16T06:53:42",
+  "period_count": 137,
+  "document_count": 13647,
+  "documents_fetched": 13422,
+  "documents_skipped": 58,
+  "documents_saved_total": 13480,
+  "output_files": [
+    "periods.json",
+    "documents_metadata.jsonl",
+    "documents_metadata.csv",
+    "documents/*.json"
+  ]
 }

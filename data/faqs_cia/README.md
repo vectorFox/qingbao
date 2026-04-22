@@ -48,13 +48,36 @@
 
 `[scripts/scrape_faqs_cia.py](C:\Users\FoxNest\Documents\GitHub\qingbao\scripts\scrape_faqs_cia.py)`
 
-该脚本只依赖 Python 标准库，支持：
+依赖文件：
+
+`[requirements.txt](C:\Users\FoxNest\Documents\GitHub\qingbao\requirements.txt)`
+
+Notebook 版本：
+
+`[notebooks/faqs_cia_scraper.ipynb](C:\Users\FoxNest\Documents\GitHub\qingbao\notebooks\faqs_cia_scraper.ipynb)`
+
+该脚本依赖少量常见 Python 包，支持：
 
 - 全量刷新元数据
 - 全量或分批抓取正文
 - 自动跳过已保存正文
 - 请求重试
 - 原子写入，避免长跑过程中写坏文件
+
+当前仓库中的优化版本实际使用：
+
+- `requests`
+- `beautifulsoup4`
+- `lxml`
+- `pandas`
+- `tqdm`
+- `notebook`
+
+安装依赖：
+
+```bash
+pip install -r requirements.txt
+```
 
 ### 只刷新元数据
 
